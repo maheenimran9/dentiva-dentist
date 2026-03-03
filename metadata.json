@@ -1,0 +1,5 @@
+{
+  "name": "Dentiva - Modern Dental Care",
+  "description": "A premium, high-trust dental clinic website designed for patient conversion and professional healthcare branding.",
+  "requestFramePermissions": ["geolocation"]
+}
