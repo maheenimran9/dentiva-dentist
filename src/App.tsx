@@ -652,6 +652,7 @@ const Footer = () => (
 
       <div className="pt-12 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
         <p className="text-slate-500 text-sm">© 2024 Dentiva Dental Clinic. All rights reserved.</p>
+        <p className="text-slate-500 text-sm">Designed Developed and deployed by Maheen.</p>
         <div className="flex gap-8">
           <a href="#" className="text-slate-500 text-sm hover:text-teal-600">Privacy Policy</a>
           <a href="#" className="text-slate-500 text-sm hover:text-teal-600">Terms of Service</a>
